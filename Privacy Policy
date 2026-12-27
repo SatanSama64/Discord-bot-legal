@@ -1,0 +1,17 @@
+Privacy Policy – Höllenwacht Discord Bot
+
+Last updated: December 28, 2026
+
+1. Data Collected
+This private application only accesses basic account information (`user.info.basic`) and public video metadata (`video.list`) of the authorized TikTok account owner (such as video ID, title, description, share URL, and cover image URL).
+
+2. How Data Is Used
+The fetched metadata is used exclusively to post formatted notification embeds to a designated Discord channel.
+
+3. Data Storage and Sharing
+- No personal data from third parties or Discord server members is collected, stored, sold, or shared.
+- Only the ID of the most recently posted video is stored locally in a JSON file (`last_posts.json`) to prevent duplicate notifications.
+- OAuth access and refresh tokens are stored locally in an environment file (`.env`) and are never exposed or shared.
+
+4. Data Deletion
+Since no third-party user data is stored, no deletion requests for external users apply. The owner may revoke API access at any time through TikTok account settings.
